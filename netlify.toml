@@ -1,0 +1,7 @@
+[build]
+  command = "bun run build"
+  publish = "dist"
+
+# A SSR Function é gerada pelo Nitro (preset "netlify") em
+# .netlify/functions-internal/server e detectada automaticamente pelo Netlify.
+# Não definir [functions] manualmente para não conflitar com a função interna.
